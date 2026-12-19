@@ -19,7 +19,7 @@ def test_get_all_users():
 def test_get_existing_user(request):
     response = requests.get(f"{BASE_URL}/users/1")
 
-    expected_status = 201
+    expected_status = 200
 
     # Attach API details to this test for the bug reporter
     request.node.user_properties.extend([
